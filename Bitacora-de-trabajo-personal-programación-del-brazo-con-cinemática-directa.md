@@ -1,3 +1,5 @@
+> 
+***
 Bitácora de trabajo personal programación del brazo con cinemática directa.
 -Formulación de las ecuaciones de cinemática directa:(3/12)
  Comenzamos con el trabajo mecánico del brazo, partiendo por tener conciencia de que todos los movimientos del brazo, pueden ser
